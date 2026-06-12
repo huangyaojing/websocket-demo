@@ -1,0 +1,14 @@
+{
+  "name": "websocket-demo",
+  "version": "1.0.0",
+  "description": "一个基础的 WebSocket 服务端与客户端示例",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "huangyaojing",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
